@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tasks_md/features/home/presentation/screens/welcome_screen.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:flutter_tasks_md/features/tasks/domain/entities/task.dart';
 
@@ -11,7 +10,7 @@ Future<void> main() async {
   await Hive.initFlutter();
   Hive.registerAdapter(TaskAdapter());
   
-  runApp(const ProviderScope(child: MyApp()));
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
